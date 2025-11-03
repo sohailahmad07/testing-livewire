@@ -8,7 +8,6 @@ Alpine.data('counter', () => ({
 
 this.js.doSomething = function (e) {
     console.log(this.name);
-    console.log(this.$wire.name)
     console.log($wire.name)
 }
 
@@ -16,7 +15,6 @@ this.js.doSomething = function (e) {
 /*
 $wire.js.doSomething = function (e) {
     console.log(this.name);
-    console.log(this.$wire.name)
     console.log($wire.name)
 }
 */

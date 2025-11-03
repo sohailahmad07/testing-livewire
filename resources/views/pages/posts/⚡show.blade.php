@@ -32,14 +32,12 @@ new class extends Component {
     // work in both cases with or with @ script tag
     // this.js.doSomething = function (e) {
     //     console.log(this.name);
-    //     console.log(this.$wire.name)
     //     console.log($wire.name)
     // }
 
     // work only when the script is wraped in @ script tag
     $wire.js.doSomething = function (e) {
         console.log(this.name);
-        console.log(this.$wire.name)
         console.log($wire.name)
     }
 
